@@ -7,8 +7,7 @@ from sklearn.metrics import accuracy_score, f1_score, classification_report
 import joblib
 
 # 📌 Step 2: Load Dataset
-df = pd.read_csv(r"C:\Users\lenovo\Downloads\archive (3)\Crop_recommendation.csv")
-
+df = pd.read_csv("Crop_recommendation.csv")
 print("✅ Dataset Loaded Successfully")
 print("Shape of dataset:", df.shape)
 print("\nColumns present:", df.columns.tolist())
